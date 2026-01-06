@@ -1,0 +1,1047 @@
+:root {
+  --button-colors: #f15a29;
+  --p-colors: #555;
+  --nav-colors: #4D312C;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  margin-bottom: 10%;
+}
+
+.hero-wrapper {
+  position: relative;
+  background: #dfd2bf;
+}
+
+/* RIGHT IMAGE */
+.img_side {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  z-index: 1;
+}
+
+.img_side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+header {
+  position: relative;
+  z-index: 3;
+}
+
+.navbar {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 0;
+}
+
+.menu-btn {
+  display: none;
+  background: #222;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  align-items: center;
+  gap: 8px;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav li {
+  list-style: none;
+}
+
+nav li a {
+  font-family: "Mitr", sans-serif;
+  text-decoration: none;
+  color: var(--nav-colors);
+  font-size: 22px;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 6px;
+  transition: color 0.3s ease;
+}
+
+/* underline */
+nav li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--button-colors);
+  transition: width 0.3s ease;
+}
+
+nav li a:hover {
+  color: var(--button-colors);
+}
+
+nav li a:hover::after {
+  width: 100%;
+}
+
+/* RIGHT NAV */
+.right-nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+}
+
+.Book a {
+  font-family: "Mitr", sans-serif;
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.Book a:hover {
+  color: var(--button-colors);
+}
+
+.Book a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 35%;
+  height: 3px;
+  background: var(--button-colors);
+  margin-left: -50%;
+}
+
+.call {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--button-colors);
+  font-family: sans-serif;
+  color: white;
+  padding: 18px 30px;
+  border-radius: 30px;
+}
+
+.call:hover {
+  background-color: #dc4620;
+
+}
+
+.right-nav img {
+  width: 20px;
+}
+
+.right-nav span {
+  color: white;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+/* HERO WRAPPER  */
+.hero-wrapper {
+  position: relative;
+  min-height: 90vh;
+  background: #dfd2bf;
+  overflow: hidden;
+}
+
+/* RIGHT IMAGE  */
+.img_side {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  z-index: 1;
+}
+
+.img_side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+/*  HERO  */
+.hero {
+  position: relative;
+  z-index: 2;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.Home-container {
+  width: 80%;
+  margin: auto;
+}
+
+.hero-content-left {
+  width: 50%;
+}
+
+.hero-content-left h1 {
+  width: 90%;
+  font-family: "Mitr", sans-serif;
+  font-size: 58px;
+  color: var(--nav-colors);
+  margin-bottom: 20px;
+}
+
+.hero-content-left p {
+  font-family: "Raleway", sans-serif;
+  font-size: 22px;
+  color: var(--p-colors);
+  line-height: 1.5;
+}
+
+.btns {
+  margin-top: 35px;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.menu {
+  background: var(--button-colors);
+  border: none;
+  color: #fff;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-family: "Mitr", sans-serif;
+  cursor: pointer;
+}
+
+.menu:hover {
+  background-color: #dc4620;
+
+}
+
+.icon {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.icon a {
+  text-decoration: none;
+  color: var(--button-colors);
+  font-size: 18px;
+}
+
+.healthy-food-content {
+  text-align: center;
+  margin-top: 10%;
+}
+
+.healthy-food-content h1 {
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.healthy-food-content p {
+  font-family: "Raleway", sans-serif;
+  font-weight: normal;
+  font-size: 20px;
+  color: var(--p-colors);
+  line-height: 1.5;
+  margin-bottom: 60px;
+}
+
+.food-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: center;
+
+
+}
+
+.food-card {
+  background-color: #fff;
+  border: 1px solid #bebebe;
+  border-radius: 8px;
+  padding: 40px 25px;
+}
+
+.food-card:hover {
+  border: none;
+  box-shadow: 2px 3px 10px #e35c3a7a;
+  color: var(--button-colors);
+}
+
+.food-card img {
+  margin-top: 25px;
+}
+
+.food-card h2 {
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 25px;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.food-card p {
+  width: 80%;
+  margin: auto;
+  font-family: "Raleway", sans-serif;
+  font-weight: normal;
+  font-size: 20px;
+  color: var(--p-colors);
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+/* review customer */
+.review-content {
+  text-align: center;
+}
+
+.review-content h1 {
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.review-content p {
+  font-family: "Raleway", sans-serif;
+  font-weight: normal;
+  font-size: 20px;
+  color: var(--p-colors);
+  line-height: 1.5;
+  margin-bottom: 60px;
+}
+
+.review-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: center;
+
+
+}
+
+.review-card {
+  background-color: #fff;
+  border: 1px solid #bebebe;
+  border-radius: 8px;
+  padding: 40px 25px;
+
+
+}
+
+.review-card:hover {
+  border: none;
+  box-shadow: 2px 3px 10px #e35c3a7a;
+}
+
+.review-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.review-card p {
+  font-family: "Raleway", sans-serif;
+  font-weight: normal;
+  font-size: 20px;
+  color: var(--p-colors);
+  line-height: 1.5;
+  margin-bottom: 30px;
+
+}
+
+.line {
+  width: 60px;
+  height: 2px;
+  background: #bebebe;
+  margin: 0 auto 20px;
+}
+
+.stars {
+  margin-top: 25px;
+  color: var(--button-colors);
+  margin-bottom: 10px;
+}
+
+.stars span {
+  color: var(--p-colors);
+
+}
+
+/* end review customer */
+.food-sec{
+  background-color: #4D312C;
+  padding-top: 6%;
+  padding-bottom: 6%;
+  
+}
+.food-menu {
+  position: relative;
+}
+
+.food-menu-content {
+  margin-bottom: 6%;
+}
+
+.food-menu-content h1 {
+  font-size: 3rem;
+  font-family: "Mitr",sans-serif;
+  color: white;
+}
+
+.food-menu-content p {
+  font-family: "Raleway", sans-serif;
+  line-height: 1.5;
+  color: #7b7b7b;
+  font-size: 22px;
+
+}
+
+.btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-color: var(--button-colors);
+  color: white;
+  border: none;
+  font-family: "mitr", sans-serif;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 17px;
+
+}
+.btn:hover{
+    background-color: #dc4620;
+
+}
+
+.menu-navbar {
+  display: flex;
+  gap: 35px;
+  border-bottom: 1px solid gray;
+}
+
+.menu-navbar li {
+  list-style: none;
+  font-size: 22px;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.menu-navbar li a {
+  text-decoration: none;
+  color: white;
+  position: relative;
+  padding-bottom: 26px;
+  transition: color 0.3s ease;
+}
+
+/* Underline */
+.menu-navbar li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 4px;
+  background-color: var(--button-colors);
+  transition: width 0.3s ease-in-out;
+}
+
+/* Hover underline */
+.menu-navbar li a:hover::after {
+  width: 100%;
+
+}
+
+/* Focus underline */
+.menu-navbar li a:focus::after {
+  width: 100%;
+}
+
+.menu-navbar li.active a::after {
+  width: 100%;
+}
+
+.menu-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: center;
+  margin-top: 8%;
+}
+
+.menu-card {
+  background-color: #fff;
+  border: 1px solid #bebebe;
+  border-radius: 8px;
+  padding: 40px 25px;
+
+}
+
+.menu-card img {
+  width: 230px;
+  transition: 0.3s ease;
+
+}
+
+.menu-card:hover {
+  border: none;
+  box-shadow: 2px 3px 10px #e35c3a7a;
+}
+
+.menu-card:hover img {
+  width: 200px;
+  height: 200px;
+}
+
+
+.menu-card h2 {
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 25px;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.menu-card p {
+  width: 80%;
+  margin: auto;
+  font-family: "Raleway", sans-serif;
+  font-weight: normal;
+  font-size: 20px;
+  color: var(--p-colors);
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.order {
+  position: relative;
+  text-decoration: none;
+  color: var(--button-colors);
+  font-size: 22px;
+  font-weight: 500;
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+.order:hover {
+  font-size: 25px;
+  transition: 0.3s ease;
+}
+
+.order::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--button-colors);
+  margin-left: -50%;
+}
+
+.imag {
+  position: relative;
+}
+
+.price {
+  position: absolute;
+  bottom: 30px;
+  right: 80px;
+  width: 65px;
+  height: 65px;
+  background: #e35b3a;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+ 
+
+.booking {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 10%;
+}
+
+.image-box img {
+  width: 90%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.form-box h2 {
+  margin-top: 20px;
+  font-family: "Mitr",sans-serif;
+  color: var(--nav-colors);
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.form-box p {
+  color: var(--p-colors);
+  font-family: "Raleway",sans-serif;
+  font-size: 18px;
+  margin-bottom: 35px;
+  line-height: 1.5;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 16px 14px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+textarea {
+  border-radius: 20px;
+  resize: none;
+  height: 100px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+button {
+  margin-top: 10px;
+  background: var(--button-colors);
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #cf5b31;
+}
+
+
+
+
+/* instagram */
+
+.instagram {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* images */
+.instagram div img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ICON CONTAINER */
+.insta-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+/* LINK STYLE */
+.insta-tag {
+  background: #fff;
+  padding: 14px 35px;
+  border-radius: 40px;
+  color: #e35b3a;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ICON COLOR */
+.insta-tag i {
+  font-size: 20px;
+}
+
+
+
+
+/* footer */
+.footer {
+  background-color: rgb(252, 242, 228);
+}
+
+.footer .container {
+  margin-bottom: 0;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.logo img {
+  width: 35%;
+  margin-bottom: 35px;
+}
+
+.footer-col {
+  margin-top: 50px;
+}
+
+.footer-col h3 {
+  font-family: "Raleway", sans-serif;
+  color: #222;
+  margin-bottom: 50px;
+}
+
+.footer-col p {
+  font-family: "Raleway", sans-serif;
+  line-height: 1.7;
+  font-size: 1.2rem;
+  margin-bottom: 10%;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  font-family: "Raleway", sans-serif;
+  margin-bottom: 25px;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  color: #ff4a17;
+  text-decoration: underline;
+}
+
+.socials i {
+  background: #ff4a17;
+  color: #fff;
+  padding: 10px;
+  border-radius: 4px;
+  margin-right: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.phone a {
+  text-decoration: none;
+  color: #ff4a17;
+  font-family: "Raleway", sans-serif;
+  font-size: 1.5rem;
+}
+
+
+.email a {
+  text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  color: #ff4a17;
+
+}
+
+.copyright {
+  text-align: center;
+  font-family: "Raleway", sans-serif;
+  margin-top: 5%;
+  font-size: 1rem;
+  color: #222;
+
+}
+
+/*SCROLL TOP*/
+
+.scroll-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: var(--button-colors);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+}
+
+.scroll-top a {
+  text-decoration: none;
+  color: white;
+}
+
+
+
+
+
+@media (max-width: 992px) {
+
+  nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #222;
+    flex-direction: column;
+    padding: 30px;
+    display: none;
+  }
+
+  nav li a {
+    color: #fff;
+    font-size: 18px;
+  }
+
+  .menu-btn {
+    display: flex;
+  }
+
+  #menu-toggle:checked~nav {
+    display: flex;
+  }
+
+  .right-nav {
+    display: none;
+  }
+
+  .hero-content-left h1 {
+    font-size: 44px;
+  }
+
+  /* FOOD & REVIEW */
+  .food-cards,
+  .review-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+   .menu-cards{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+   .booking {
+    grid-template-columns: 1fr; /* Hal column */
+  }
+ 
+
+  .image-box img {
+    width: 100%;
+    height: auto;
+  }
+
+
+  /* INSTAGRAM */
+  .instagram {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* FOOTER */
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+}
+
+/* 766 markuu gaaro qari hero image */
+@media (max-width: 766px) {
+
+  .img_side {
+    display: none;
+  }
+
+  .hero-content-left {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* FOOTER */
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    text-align: center;
+  }
+  .food-menu-content{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+}
+
+/* mobile*/
+@media (max-width: 576px) {
+
+  /* HERO */
+  .hero {
+    height: auto;
+    padding: 60px 0;
+  }
+
+  .hero-content-left {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-content-left h1 {
+    font-size: 32px;
+    width: 100%;
+  }
+
+  .hero-content-left p {
+    font-size: 17px;
+  }
+
+  .btns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* FOOD & REVIEW */
+  .food-cards,
+  .review-cards {
+    grid-template-columns: 1fr;
+  }
+
+   .food-menu {
+    text-align: left;
+    gap: 25px;
+  }
+
+  /* Title & text */
+  .food-menu-content h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+  }
+
+  .food-menu-content p {
+    font-size: 22px;
+    line-height: 1.6;
+  }
+
+  /* Button */
+  .food-menu-content .btn {
+    margin: 20px 0 30px;
+    padding: 14px 40px;
+    font-size: 16px;
+  }
+
+  .menu-navbar {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  
+  
+
+  .menu-navbar li a {
+    font-size: 16px;
+  }
+
+  /* Menu cards */
+  .menu-cards {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .menu-card {
+    text-align: center;
+  }
+
+  .menu-card h2 {
+    font-size: 18px;
+  }
+
+  .menu-card p {
+    font-size: 15px;
+  }
+
+
+  /* INSTAGRAM */
+  .instagram {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* FOOTER */
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 30px;
+  }
+
+}
+
+
+
+
+
+
+
+
+
